@@ -1,5 +1,5 @@
 # Pearl Current
 
-An original marble-chain shooter game in a single HTML file. A string of pearls drifts along a spiral current toward a whirlpool; an octopus at the centre shoots pearls into it. Match three or more of the same colour to pop them, and close gaps on matching colours for combos.
+Marble-chain shooter in a single HTML file. Shoot pearls from the octopus into the chain before it reaches the whirlpool. Match three or more of a color to pop them.
 
-Open `index.html` in a browser to play.
+To play, open `index.html` in a browser.
